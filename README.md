@@ -386,6 +386,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Knowledge Management
 - [bedrock](./plugins/bedrock)
+- [QuoteMem](https://github.com/QuoteMem/QuoteMem/tree/main/integrations/claude-code) — Claude Code plugin that recalls past conversations with source quotes and keeps earlier versions of updated memories.
 
 ## External Marketplaces
 
